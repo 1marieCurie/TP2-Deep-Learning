@@ -1,0 +1,18 @@
+# Deep Learning essentials
+tensorflow==2.20.0
+keras==3.12.0
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
+scikit-learn==1.7.2
+
+#python compatible version
+python 3.10
+
+# Jupyter notebooks
+jupyter==1.1.1
+ipykernel==7.1.0
+
+# Kaggle integration
+kagglehub==0.3.13
